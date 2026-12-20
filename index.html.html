@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1F1515">
+  <title>Our First Meet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Night sky: stars, floating embers (drawn by main.js) -->
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <main id="game">
+
+    <!-- ================= PAGE 1: OUR FIRST MEET ================= -->
+    <section class="scene active" id="scene1" aria-label="Chapter 1: Our First Meet">
+
+      <svg class="lilies" id="lilies" aria-hidden="true"></svg>
+
+      <div class="top">
+        <h1 class="title">Our First Meet</h1>
+        <p class="date">26 November</p>
+        <p class="bday">Happy Birthday, Abhay</p>
+      </div>
+
+      <div class="stage">
+        <img class="char abhay" src="abhay.png" alt="Abhay">
+
+        <svg class="link" viewBox="0 0 200 90" aria-hidden="true">
+          <path class="dash" d="M0 62 Q38 82 72 54"/>
+          <path class="dash heart" d="M100 66 C70 44 78 18 100 31 C122 18 130 44 100 66 Z"/>
+          <path class="dash" d="M128 54 Q162 82 200 60"/>
+        </svg>
+
+        <img class="char her" src="her.png" alt="Me">
+      </div>
+
+      <button class="play" id="play" type="button">
+        <svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z"/></svg>
+        PLAY
+      </button>
+    </section>
+
+    <!-- ================= PAGE 2: METRO STATION (built next) ================= -->
+    <section class="scene" id="scene2" aria-label="Chapter 2: Metro Station">
+      <div class="placeholder">
+        <h2>The Metro Station</h2>
+        <p>Chapter 2 is coming next.</p>
+      </div>
+    </section>
+
+    <!-- ================= PAGE 3: WALKING TOGETHER (built after) ================= -->
+    <section class="scene" id="scene3" aria-label="Chapter 3: Walking Together">
+      <div class="placeholder">
+        <h2>Walking Together</h2>
+        <p>Chapter 3 is coming after that.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
